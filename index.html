@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emni Gifts | উপহার নয়, ভালোবাসার প্রকাশ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --romantic-primary: #ff7eb9;
+            --romantic-bg: #fff5f8;
+            --romantic-text: #8e0e3c;
+        }
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            cursor: none;
+        }
+        .font-serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Romantic Mode Specific Styles */
+        .theme-romantic {
+            background: linear-gradient(135deg, #8e0e3c 0%, #A80301 50%, #5a0201 100%);
+            color: #fff;
+        }
+        .theme-romantic .glass {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .theme-romantic .text-muted {
+            color: #fce4ec;
+        }
+        .theme-romantic .accent-color {
+            color: #ff80ab;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #A80301;
+            border-radius: 10px;
+        }
+        
+        .glow-soft {
+            box-shadow: 0 0 20px rgba(255, 126, 185, 0.3);
+        }
+        
+        /* Smooth scale hover */
+        .hover-scale {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-scale:hover {
+            transform: scale(1.02);
+        }
+
+        /* Animation utilities */
+        .parallax-bg {
+            will-change: transform;
+        }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "framer-motion": "https://esm.sh/framer-motion@^11.11.17",
+        "lucide-react": "https://esm.sh/lucide-react@^0.460.0",
+        "clsx": "https://esm.sh/clsx@^2.1.1",
+        "tailwind-merge": "https://esm.sh/tailwind-merge@^2.3.0"
+      }
+    }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="transition-all duration-700">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
